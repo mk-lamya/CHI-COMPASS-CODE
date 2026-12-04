@@ -1,0 +1,247 @@
+{
+  "barcelona/sagrada": {
+    "src": "/images/places/barcelona-sagrada.jpg",
+    "artist": "Canaan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SF_maig_2_cropped.jpg"
+  },
+  "barcelona/gothic": {
+    "src": "/images/places/barcelona-gothic.jpg",
+    "artist": "Llull",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Carrer_del_Bisbe.jpg"
+  },
+  "barcelona/smdm": {
+    "src": "/images/places/barcelona-smdm.jpg",
+    "artist": "Kent Wang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Mar,_Barcelona_05.jpg"
+  },
+  "barcelona/picasso": {
+    "src": "/images/places/barcelona-picasso.jpg",
+    "artist": "uayebt",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Museu_Picasso_Barcelona.jpg"
+  },
+  "barcelona/guell": {
+    "src": "/images/places/barcelona-guell.jpg",
+    "artist": "essetefano",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg"
+  },
+  "barcelona/batllo": {
+    "src": "/images/places/barcelona-batllo.jpg",
+    "artist": "ChristianSchd",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg"
+  },
+  "barcelona/pedrera": {
+    "src": "/images/places/barcelona-pedrera.jpg",
+    "artist": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0,_general_view.jpg"
+  },
+  "barcelona/santpau": {
+    "src": "/images/places/barcelona-santpau.jpg",
+    "artist": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hospital_Sant_Pau,_main_facade.jpg"
+  },
+  "barcelona/montjuic": {
+    "src": "/images/places/barcelona-montjuic.jpg",
+    "artist": ":Puigalder",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Castell_de_Montjuic_-_Fossat_entrada_-_Barcelona_(Catalonia).jpg"
+  },
+  "barcelona/boqueria": {
+    "src": "/images/places/barcelona-boqueria.jpg",
+    "artist": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Mercat_de_Sant_Josep_(la_Boqueria)_-_Entrance.jpg"
+  },
+  "pittsburgh/cathedral": {
+    "src": "/images/places/pittsburgh-cathedral.jpg",
+    "artist": "Notyourbroom",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Learning_stitch_1.jpg"
+  },
+  "pittsburgh/carnegie": {
+    "src": "/images/places/pittsburgh-carnegie.jpg",
+    "artist": "HoboJones",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carnegie_Music_Hall_Pittsburgh.JPG"
+  },
+  "pittsburgh/phipps": {
+    "src": "/images/places/pittsburgh-phipps.jpg",
+    "artist": "Piotrus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phipps_conservatory_0.JPG"
+  },
+  "pittsburgh/incline": {
+    "src": "/images/places/pittsburgh-incline.jpg",
+    "artist": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ascending_the_Duquesne_Incline.jpg"
+  },
+  "pittsburgh/point": {
+    "src": "/images/places/pittsburgh-point.jpg",
+    "artist": "Matt Joseph",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-12-28_-_Point_State_Park_in_Pittsburgh_PA_US.jpg"
+  },
+  "pittsburgh/warhol": {
+    "src": "/images/places/pittsburgh-warhol.jpg",
+    "artist": "Popscreenshot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Andy_Warhol_Museum.jpg"
+  },
+  "pittsburgh/heinz": {
+    "src": "/images/places/pittsburgh-heinz.jpg",
+    "artist": "Nakrakosky at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:HistoryCener_from_Strip_District.JPG"
+  },
+  "pittsburgh/strip": {
+    "src": "/images/places/pittsburgh-strip.jpg",
+    "artist": "Perry Quan from Oakville, Canada",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Strip_District,_Pittsburgh.jpg"
+  },
+  "pittsburgh/mattress": {
+    "src": "/images/places/pittsburgh-mattress.jpg",
+    "artist": "Popscreenshot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mattress_Factory_Museum.jpg"
+  },
+  "pittsburgh/fallingwater": {
+    "src": "/images/places/pittsburgh-fallingwater.jpg",
+    "artist": "lachrimae72",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg"
+  },
+  "venue-barcelona": {
+    "src": "/images/venue-barcelona.jpg",
+    "artist": "Enric",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:160_Centre_de_Convencions_Internacional_de_Barcelona_(CCIB),_pl._Willy_Brandt.jpg"
+  },
+  "venue-pittsburgh": {
+    "src": "/images/venue-pittsburgh.jpg",
+    "artist": "TheZachMorrisExperience",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ConventionCenterfromNorthside.jpg"
+  },
+  "city-barcelona": {
+    "src": "/images/city-barcelona.jpg",
+    "artist": "frank müller",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_skyline.jpg"
+  },
+  "city-pittsburgh": {
+    "src": "/images/city-pittsburgh.jpg",
+    "artist": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Pittsburgh_from_Duquesne_Incline_in_the_morning.jpg"
+  },
+  "tab-plan": {
+    "src": "/images/tab-plan.jpg",
+    "artist": "Cathryn Lavery cathrynlavery",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Writing_in_a_journal_(Unsplash).jpg"
+  },
+  "tab-explore": {
+    "src": "/images/tab-explore.jpg",
+    "artist": "NOAASatellites",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:AMS_2016_Annual_Meeting_Poster_Session_(24395208872).jpg"
+  },
+  "tab-community": {
+    "src": "/images/tab-community.jpg",
+    "artist": "International Conference Intelligent Transportation",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_break_(21621491816).jpg"
+  },
+  "tab-card": {
+    "src": "/images/tab-card.jpg",
+    "artist": "International Conference Intelligent Transportation",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_break_(21026540443).jpg"
+  },
+  "tab-settings": {
+    "src": "/images/tab-settings.jpg",
+    "artist": "Lauren Mancke",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg"
+  },
+  "tab-report": {
+    "src": "/images/tab-report.jpg",
+    "artist": "Isarra",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimania_2012_information_help_desk.jpg"
+  },
+  "tab-feedback": {
+    "src": "/images/tab-feedback.jpg",
+    "artist": "Alejandro Escamilla alejandroescamilla",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_with_smartphone_and_laptop_(Unsplash).jpg"
+  },
+  "tab-connect": {
+    "src": "/images/tab-connect.jpg",
+    "artist": "USDAgov",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_National_Civil_Rights_Conference_(20151104-OSEC-LSC-0011).jpg"
+  },
+  "tab-qa": {
+    "src": "/images/tab-qa.jpg",
+    "artist": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Audience_-_Strategic_Transformations_-_Museums_in_21st_Century_-_International_Conference_and_Seminar_-_Science_City_-_Kolkata_2014-02-13_2295.JPG"
+  },
+  "tab-meetups": {
+    "src": "/images/tab-meetups.jpg",
+    "artist": "The Official CTBTO Photostream",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CTBTO_Science_and_Technology_conference_-_Flickr_-_The_Official_CTBTO_Photostream_(29).jpg"
+  },
+  "tab-chat": {
+    "src": "/images/tab-chat.jpg",
+    "artist": "Rawpixel Ltd",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Diverse_people_using_phones.jpeg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "CHI Compass",
+  "short_name": "CHI Compass",
+  "description": "An accessible, energy-aware companion for CHI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#294270",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

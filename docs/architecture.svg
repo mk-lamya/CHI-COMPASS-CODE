@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">CHI Compass system architecture</title>
+  <desc id="d">The attendee's browser talks over HTTPS to a Next.js server. The server stores data in MongoDB, transcribes speech with Whisper, sends automatic announcements, and routes agent questions to InteRecAgent first, then to an n8n workflow, then to its built-in agent. InteRecAgent, n8n and the built-in agent all use a self-hosted Ollama server reached with an API key.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#8a94a8"/></marker>
+    <style>
+      .h{font-size:19px;font-weight:700;fill:#fff}
+      .tag{font-size:12px;font-weight:700;letter-spacing:1px}
+      .ct{font-size:14.5px;font-weight:600;fill:#e8ecf4}
+      .cs{font-size:12px;fill:#9aa3b5}
+      .li{font-size:12.5px;fill:#c3c9d6}
+      .lb{font-size:13px;fill:#c3c9d6}
+      .cell{fill:#1f2533;stroke:#323a4b}
+    </style>
+  </defs>
+  <rect width="1200" height="950" rx="22" fill="#111621"/>
+  <text x="40" y="52" font-size="24" font-weight="700" fill="#fff">CHI Compass</text>
+  <text x="214" y="52" font-size="17" fill="#9aa3b5">System architecture</text>
+
+  <!-- Browser -->
+  <rect x="40" y="80" width="1120" height="200" rx="14" fill="#122422" stroke="#2bb5a0" stroke-width="1.5"/>
+  <text x="64" y="114" class="h">Browser</text>
+  <text x="152" y="114" class="tag" fill="#2bd4b4">ATTENDEE DEVICE · WORKS OFFLINE</text>
+  <g>
+    <rect class="cell" x="64" y="134" width="256" height="57" rx="8"/><circle cx="82" cy="155" r="4.5" fill="#2bd4b4"/><text x="96" y="160" class="ct">React UI</text><text x="96" y="180" class="cs">React 19 · Tailwind · 5 designs</text>
+    <rect class="cell" x="336" y="134" width="256" height="57" rx="8"/><circle cx="354" cy="155" r="4.5" fill="#2bd4b4"/><text x="368" y="160" class="ct">Zustand store</text><text x="368" y="180" class="cs">persisted in localStorage</text>
+    <rect class="cell" x="608" y="134" width="256" height="57" rx="8"/><circle cx="626" cy="155" r="4.5" fill="#2bd4b4"/><text x="640" y="160" class="ct">Program index</text><text x="640" y="180" class="cs">sessions · papers · topics</text>
+    <rect class="cell" x="880" y="134" width="256" height="57" rx="8"/><circle cx="898" cy="155" r="4.5" fill="#2bd4b4"/><text x="912" y="160" class="ct">Recommenders</text><text x="912" y="180" class="cs">topic match · serendipity</text>
+    <rect class="cell" x="64" y="204" width="256" height="57" rx="8"/><circle cx="82" cy="225" r="4.5" fill="#2bd4b4"/><text x="96" y="230" class="ct">BM25 search</text><text x="96" y="250" class="cs">lexical paper search</text>
+    <rect class="cell" x="336" y="204" width="256" height="57" rx="8"/><circle cx="354" cy="225" r="4.5" fill="#2bd4b4"/><text x="368" y="230" class="ct">Assistant intents</text><text x="368" y="250" class="cs">on-device, no server needed</text>
+    <rect class="cell" x="608" y="204" width="256" height="57" rx="8"/><circle cx="626" cy="225" r="4.5" fill="#2bd4b4"/><text x="640" y="230" class="ct">Voice</text><text x="640" y="250" class="cs">records 16 kHz audio · reads aloud</text>
+    <rect class="cell" x="880" y="204" width="256" height="57" rx="8"/><circle cx="898" cy="225" r="4.5" fill="#2bd4b4"/><text x="912" y="230" class="ct">Service worker</text><text x="912" y="250" class="cs">offline cache · push</text>
+  </g>
+
+  <!-- HTTPS link -->
+  <line x1="600" y1="286" x2="600" y2="304" stroke="#8a94a8" stroke-width="2" marker-start="url(#a)"/>
+  <rect x="300" y="308" width="600" height="30" rx="15" fill="#1f2533" stroke="#323a4b"/>
+  <text x="600" y="328" text-anchor="middle" class="lb">HTTPS · public program JSON · opt-in social APIs · agent queries · audio</text>
+  <line x1="600" y1="342" x2="600" y2="360" stroke="#8a94a8" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- Next.js server -->
+  <rect x="40" y="366" width="1120" height="270" rx="14" fill="#1a1a3a" stroke="#8b8ef0" stroke-width="1.5"/>
+  <text x="64" y="400" class="h">Next.js server</text>
+  <text x="210" y="400" class="tag" fill="#a5a8f5">NODE · APP ROUTER</text>
+  <g>
+    <rect class="cell" x="64" y="420" width="256" height="57" rx="8"/><circle cx="82" cy="441" r="4.5" fill="#a5a8f5"/><text x="96" y="446" class="ct">App Router pages</text><text x="96" y="466" class="cs">attendee &amp; organizer UI</text>
+    <rect class="cell" x="336" y="420" width="256" height="57" rx="8"/><circle cx="354" cy="441" r="4.5" fill="#a5a8f5"/><text x="368" y="446" class="ct">API routes</text><text x="368" y="466" class="cs">/api/*</text>
+    <rect class="cell" x="608" y="420" width="256" height="57" rx="8"/><circle cx="626" cy="441" r="4.5" fill="#a5a8f5"/><text x="640" y="446" class="ct">proxy.ts + roles</text><text x="640" y="466" class="cs">organizer routes · chair vs. team</text>
+    <rect class="cell" x="880" y="420" width="256" height="57" rx="8"/><circle cx="898" cy="441" r="4.5" fill="#a5a8f5"/><text x="912" y="446" class="ct">Web Push</text><text x="912" y="466" class="cs">notifications to devices</text>
+    <rect class="cell" x="64" y="490" width="256" height="57" rx="8"/><circle cx="82" cy="511" r="4.5" fill="#a5a8f5"/><text x="96" y="516" class="ct">Agent router</text><text x="96" y="536" class="cs">InteRecAgent → n8n → built-in</text>
+    <rect class="cell" x="336" y="490" width="256" height="57" rx="8"/><circle cx="354" cy="511" r="4.5" fill="#a5a8f5"/><text x="368" y="516" class="ct">Agent loop + tools</text><text x="368" y="536" class="cs">plans first · program tools</text>
+    <rect class="cell" x="608" y="490" width="256" height="57" rx="8"/><circle cx="626" cy="511" r="4.5" fill="#a5a8f5"/><text x="640" y="516" class="ct">Photo reading</text><text x="640" y="536" class="cs">vision model · Tesseract fallback</text>
+    <rect class="cell" x="880" y="490" width="256" height="57" rx="8"/><circle cx="898" cy="511" r="4.5" fill="#a5a8f5"/><text x="912" y="516" class="ct">Calendar feed</text><text x="912" y="536" class="cs">ICS subscription</text>
+    <rect class="cell" x="64" y="560" width="256" height="57" rx="8"/><circle cx="82" cy="581" r="4.5" fill="#a5a8f5"/><text x="96" y="586" class="ct">Whisper speech to text</text><text x="96" y="606" class="cs">voice input · chat transcripts</text>
+    <rect class="cell" x="336" y="560" width="256" height="57" rx="8"/><circle cx="354" cy="581" r="4.5" fill="#a5a8f5"/><text x="368" y="586" class="ct">Automatic announcements</text><text x="368" y="606" class="cs">day start · lunch · coffee breaks</text>
+    <rect class="cell" x="608" y="560" width="256" height="57" rx="8"/><circle cx="626" cy="581" r="4.5" fill="#a5a8f5"/><text x="640" y="586" class="ct">Shared settings</text><text x="640" y="606" class="cs">set by the chair, synced to all</text>
+    <rect class="cell" x="880" y="560" width="256" height="57" rx="8"/><circle cx="898" cy="581" r="4.5" fill="#a5a8f5"/><text x="912" y="586" class="ct">Help desk</text><text x="912" y="606" class="cs">attendee ↔ organizer chats</text>
+  </g>
+
+  <!-- Links to backends -->
+  <line x1="171" y1="638" x2="171" y2="718" stroke="#8a94a8" stroke-width="2" marker-end="url(#a)"/>
+  <text x="185" y="684" class="lb">driver</text>
+  <line x1="457" y1="638" x2="457" y2="718" stroke="#8a94a8" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+  <text x="471" y="684" class="lb">HTTPS + key (optional)</text>
+  <line x1="743" y1="638" x2="743" y2="718" stroke="#8a94a8" stroke-width="2" marker-end="url(#a)"/>
+  <text x="757" y="684" class="lb">HTTPS + API key</text>
+  <line x1="1029" y1="638" x2="1029" y2="718" stroke="#8a94a8" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+  <text x="1043" y="684" class="lb">webhook (optional)</text>
+
+  <!-- MongoDB -->
+  <rect x="40" y="724" width="262" height="160" rx="14" fill="#0f2617" stroke="#3fbf5f" stroke-width="1.5"/>
+  <text x="62" y="760" class="h">MongoDB</text>
+  <text x="62" y="780" class="tag" fill="#4fd06f">DATABASE</text>
+  <text x="62" y="808" class="li">• Social data and help chats</text>
+  <text x="62" y="828" class="li">• Organizer accounts, settings</text>
+  <text x="62" y="848" class="li">• Announcements, email outbox</text>
+
+  <!-- InteRecAgent -->
+  <rect x="326" y="724" width="262" height="160" rx="14" fill="#13212e" stroke="#4aa3df" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="348" y="760" class="h">InteRecAgent</text>
+  <text x="348" y="780" class="tag" fill="#6cbcf0">OPTIONAL · RECAI</text>
+  <text x="348" y="808" class="li">• Answers typed questions first</text>
+  <text x="348" y="828" class="li">• Plans, filters, retrieves, ranks</text>
+  <text x="348" y="848" class="li">• Ranks with the app's tools</text>
+  <line x1="590" y1="804" x2="606" y2="804" stroke="#8a94a8" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#a)"/>
+
+  <!-- Ollama -->
+  <rect x="612" y="724" width="262" height="160" rx="14" fill="#2b2213" stroke="#e5a23a" stroke-width="1.5"/>
+  <text x="634" y="760" class="h">Ollama server</text>
+  <text x="634" y="780" class="tag" fill="#f0b43f">SELF-HOSTED AI · GPU</text>
+  <text x="634" y="808" class="li">• Chat: gpt-oss:20b</text>
+  <text x="634" y="828" class="li">• Vision: qwen2.5vl (room signs)</text>
+  <text x="634" y="848" class="li">• Behind an API-key proxy</text>
+
+  <!-- n8n -->
+  <rect x="898" y="724" width="262" height="160" rx="14" fill="#2a1424" stroke="#d6559b" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="920" y="760" class="h">n8n workflow</text>
+  <text x="920" y="780" class="tag" fill="#e26aaa">OPTIONAL</text>
+  <text x="920" y="808" class="li">• Mirrors the agent as a</text>
+  <text x="932" y="828" class="li">visual, editable workflow</text>
+  <text x="920" y="848" class="li">• Calls the app's tools</text>
+  <line x1="896" y1="804" x2="880" y2="804" stroke="#8a94a8" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#a)"/>
+
+  <!-- Legend -->
+  <line x1="40" y1="920" x2="70" y2="920" stroke="#8a94a8" stroke-width="2"/>
+  <text x="78" y="924" class="cs">required</text>
+  <line x1="150" y1="920" x2="180" y2="920" stroke="#8a94a8" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="188" y="924" class="cs">optional</text>
+  <text x="290" y="924" class="cs">Agent questions fall back in order: InteRecAgent, then n8n, then the built-in agent. Photos skip InteRecAgent.</text>
+</svg>
